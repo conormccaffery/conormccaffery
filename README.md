@@ -17,7 +17,7 @@ Recent Business Management Economics graduate specializing in quantitative analy
 
 **[EV Infrastructure Analysis](https://conormccaffery.github.io/ev-infrastructure-analysis/)**
 * Analyzed EV charging network data using SQL and R to identify optimal locations for infrastructure expansion.
-* **Business Outcome:** Identified localized monopolies for EV charging at California cinemas by combining economic viability metrics with sustainability goals.
+* **Business Outcome:** Identified underserved, high-opportunity cinema zip codes for further Level 2 EV charging site analysis by combining economic viability metrics with sustainability goals.
 
 **[Housing Supply & Price Analysis](https://github.com/conormccaffery/Housing-Supply-Analysis-Project)**
 * Analyzed 52 years of U.S. housing data using OLS, ARIMA, and Lasso regression in R to forecast median home prices.
